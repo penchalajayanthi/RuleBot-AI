@@ -1,0 +1,4 @@
+# RuleBot AI - Rule Based Chatbot
+# No external dependencies required
+
+Python >= 3.10
